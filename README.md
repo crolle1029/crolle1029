@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1>Hi, I'm Cameron! <br/><a >Software Engineer</a></h1>
 
-<!--
-**crolle1029/crolle1029** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2> Software Development Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>Homelab Media Server</b>
+  - [Used Proxmox to host LXC Containers and Virtual Machines]
+- <b>Python</b>
+  - [Developing a script to autopopulate patient history in EMR]
+ 
+<h2> Certifications:</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- <b>Security</b>
+  - [Security Plus]
+  
+  
+<h2>Connect with me:</h2>
+
+
+[<img align="left" alt="cameron-rolle-informationtechnology | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+
+
+[linkedin]:(https://www.linkedin.com/in/cameron-rolle-informationtechnology/)
