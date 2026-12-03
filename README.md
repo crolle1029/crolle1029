@@ -1,13 +1,13 @@
 <h1>Hi, I'm Cameron! <br/><a >Software Engineer</a></h1>
 
-<h2> Software Development Projects:</h2>
+<h2> 🖥️ Software Development Projects:</h2>
 
 - <b>Homelab Media Server</b>
   - [Used Proxmox to host LXC Containers and Virtual Machines]
 - <b>Python</b>
   - [Developing a script to autopopulate patient history in EMR]
  
-<h2> Certifications:</h2>
+<h2> 🪪 Certifications:</h2>
 
 - <b>Security</b>
   - [Security Plus]
