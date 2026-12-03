@@ -16,7 +16,7 @@
 
 - <b> Observability:</b>
   - [Currently using Grafana-alloy, Prometheus, Alertmanager and Grafana to collect system metrics and send alerts via api webhooks to an external Java GUI]
-- <b> Testsing:</b>
+- <b> Testing:</b>
   - [Currently using Ansible for automation/deployment, Pytest and Testinfra for verification of infrastructure requirements]
   
   
