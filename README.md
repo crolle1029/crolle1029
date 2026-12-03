@@ -1,4 +1,4 @@
-<h1>Hi, I'm Cameron! <br/><a >Software Engineer</a></h1>
+<h1> I'm Cameron! <br/><a >Software Engineer</a></h1>
 
 <h2> 🖥️ Software Development Projects:</h2>
 
