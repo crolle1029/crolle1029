@@ -11,6 +11,13 @@
 
 - <b>Security</b>
   - [Security Plus]
+ 
+<h2> Current/Previous Software Development Work Projects </h2>
+
+- <b> Observability:</b>
+  - [Currently using Grafana-alloy, Prometheus, Alertmanager and Grafana to collect system metrics and send alerts via api webhooks to an external Java GUI]
+- <b> Testsing:</b>
+  - [Currently using Ansible for automation/deployment, Pytest and Testinfra for verification of infrastructure requirements]
   
   
 <h2>Connect with me:</h2>
